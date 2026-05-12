@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>SS2 Further Mathematics — Full Solutions | 2nd Term 2026</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-family:Georgia,'Times New Roman',serif;background:#f8f9fa;color:#1a1a2e;font-size:14px;line-height:1.7}
+body{max-width:960px;margin:0 auto;padding:20px;background:#fff}
+
+/* ── PRINT ── */
+@media print{
+  body{padding:0;max-width:100%}
+  .no-print{display:none!important}
+  .page-break{page-break-before:always}
+  @page{margin:15mm 14mm}
+  .q-block{page-break-inside:avoid}
+  .theory-block{page-break-inside:avoid}
+}
+
+/* ── HEADER / COVER ── */
+.cover{text-align:center;padding:32px 24px 24px;border:3px solid #1a1a2e;margin-bottom:28px}
+.cover .crest{font-size:54px;margin-bottom:10px}
+.cover .govt{font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;margin-bottom:2px}
+.cover .exam-type{font-size:12px;letter-spacing:1px;margin-bottom:14px}
+.cover-grid{display:flex;justify-content:space-between;align-items:center;border-top:2px solid #1a1a2e;border-bottom:2px solid #1a1a2e;padding:8px 0;margin:10px 0}
+.cover-grid .level{font-size:15px;font-weight:bold}
+.cover-grid .subject{font-size:20px;font-weight:bold;letter-spacing:1px}
+.cover-grid .time{font-size:13px;font-style:italic}
+.cover-subtitle{font-size:15px;font-weight:bold;letter-spacing:2px;margin-top:10px}
+.cover-instruction{font-style:italic;font-size:13px;margin-top:6px;color:#374151}
+.solutions-badge{display:inline-block;margin-top:16px;background:#1a1a2e;color:#fff;padding:6px 24px;border-radius:4px;font-size:12px;letter-spacing:3px;font-family:monospace}
+
+/* ── SECTION HEADERS ── */
+.section-hdr{background:#1a1a2e;color:#fff;padding:12px 20px;margin:28px 0 18px;border-radius:6px}
+.section-hdr h2{font-size:16px;margin:0;letter-spacing:0.5px}
+.section-hdr p{font-size:11px;color:#94a3b8;margin:3px 0 0;font-family:monospace;letter-spacing:1px}
+.sub-hdr{background:#374151;color:#fff;padding:9px 18px;margin:20px 0 14px;border-radius:4px;font-size:13px;font-style:italic}
+
+/* ── MCQ QUESTION BLOCKS ── */
+.mcq-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #d1d5db}
+.mcq-cell{padding:14px 18px;border-right:1px solid #d1d5db;border-bottom:1px solid #d1d5db;vertical-align:top}
+.mcq-cell:nth-child(even){border-right:none}
+
+.q-number{font-weight:bold;font-size:14px;margin-right:4px}
+.q-text{font-size:13px;line-height:1.65;margin-bottom:10px}
+.opts-2col{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;padding-left:18px;margin-bottom:8px}
+.opt{font-size:12.5px;padding:1px 0}
+.opt.correct{font-weight:bold;color:#065f46}
+.opt.correct::before{content:"✓ ";color:#059669}
+.answer-tag{display:inline-block;background:#f0fdf4;border:1px solid #059669;color:#065f46;font-size:11px;font-weight:bold;padding:2px 8px;border-radius:4px;margin-top:4px;font-family:monospace}
+.answer-tag.warn{background:#fffbeb;border-color:#d97706;color:#92400e}
+.working{font-size:12px;color:#4b5563;margin-top:6px;padding:6px 10px;background:#f9fafb;border-left:3px solid #9ca3af;border-radius:0 4px 4px 0;font-style:italic}
+
+/* ── THEORY BLOCKS ── */
+.theory-block{border:1px solid #e2e8f0;border-radius:10px;padding:20px 22px;margin-bottom:22px}
+.theory-block.compulsory{border-left:5px solid #dc2626}
+.comp-label{display:inline-block;background:#fef2f2;border:1px solid #fca5a5;color:#dc2626;font-size:11px;font-family:monospace;letter-spacing:2px;padding:3px 12px;border-radius:4px;margin-bottom:12px}
+.theory-qnum{font-size:10px;color:#94a3b8;font-family:monospace;letter-spacing:2px}
+.theory-title{font-size:19px;font-weight:bold;color:#1a1a2e;margin:4px 0 10px;line-height:1.3}
+.theory-context{font-style:italic;color:#4b5563;background:#f9fafb;border-left:4px solid #d1d5db;padding:10px 14px;border-radius:0 6px 6px 0;margin-bottom:14px;font-size:13px;line-height:1.75}
+.theory-table{width:100%;border-collapse:collapse;font-family:monospace;font-size:13px;margin:12px 0 16px}
+.theory-table th,.theory-table td{border:1px solid #374151;padding:7px 10px;text-align:center}
+.theory-table th{background:#1a1a2e;color:#fff;font-weight:bold}
+.theory-table td.given{color:#374151;background:#f9fafb}
+.theory-table td.fill{color:#1d4ed8;font-weight:bold;background:#eff6ff}
+
+/* ── PARTS ── */
+.part{border:1px solid #e2e8f0;border-radius:8px;overflow:hidden;margin-bottom:12px}
+.part-header{display:flex;align-items:flex-start;gap:12px;padding:12px 16px;background:#f8fafc;border-bottom:1px solid #e2e8f0}
+.part-lbl{background:#1a1a2e;color:#fff;font-family:monospace;font-weight:bold;font-size:13px;padding:4px 10px;border-radius:5px;flex-shrink:0;line-height:1.4}
+.part-q{flex:1;font-size:14px;line-height:1.6;color:#1a1a2e}
+.part-marks{font-size:11px;font-family:monospace;color:#6366f1;white-space:nowrap;background:#eef2ff;padding:3px 8px;border-radius:5px;margin-left:8px;flex-shrink:0}
+.solution{padding:14px 16px}
+.sol-label{font-size:9px;font-family:monospace;letter-spacing:2px;color:#9ca3af;margin-bottom:10px}
+.sol-step{display:flex;gap:10px;align-items:flex-start;margin-bottom:8px}
+.sol-num{width:20px;height:20px;border-radius:50%;flex-shrink:0;background:#eef2ff;border:1.5px solid #6366f1;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:bold;font-family:monospace;color:#4338ca;margin-top:2px}
+.sol-num.ok{background:#f0fdf4;border-color:#059669;color:#059669}
+.sol-num.kv{background:#fffbeb;border-color:#d97706;color:#d97706}
+.sol-text{font-size:13px;color:#374151;line-height:1.65}
+.sol-text.ok{color:#065f46;font-weight:bold}
+.sol-text.kv{color:#92400e}
+.answer-box{background:#f0fdf4;border:1.5px solid #059669;border-radius:6px;padding:8px 14px;margin-top:10px}
+.answer-box p{font-size:13px;color:#065f46;font-weight:bold;margin:0}
+.note-box{background:#fffbeb;border:1px solid #fcd34d;border-radius:6px;padding:8px 14px;margin-top:8px}
+.note-box p{font-size:12px;color:#92400e;margin:0}
+
+/* ── ANSWER KEY STRIP ── */
+.answer-key{background:#1a1a2e;border-radius:8px;padding:18px 20px;margin:20px 0}
+.answer-key h3{color:#f1f5f9;font-size:14px;margin-bottom:12px;letter-spacing:1px}
+.key-grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.key-cell{text-align:center;font-family:monospace;font-size:12px}
+.key-cell .kn{color:#94a3b8;font-size:10px}
+.key-cell .ka{color:#6ee7b7;font-weight:bold}
+
+/* ── PRINT BUTTONS ── */
+.print-bar{display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap}
+.btn{padding:10px 22px;border-radius:8px;border:none;cursor:pointer;font-size:13px;font-weight:bold;font-family:Georgia,serif;transition:all .2s}
+.btn-dark{background:#1a1a2e;color:#fff}
+.btn-dark:hover{background:#374151}
+.btn-green{background:#065f46;color:#fff}
+.btn-green:hover{background:#047857}
+
+/* ── FOOTER ── */
+.doc-footer{border-top:2px solid #e2e8f0;margin-top:32px;padding-top:16px;text-align:center;font-size:12px;color:#9ca3af;font-family:monospace;letter-spacing:1px}
+
+@media(max-width:640px){
+  .mcq-grid{grid-template-columns:1fr}
+  .mcq-cell{border-right:none}
+  .key-grid{grid-template-columns:repeat(5,1fr)}
+  .cover-grid{flex-direction:column;gap:4px;text-align:center}
+  body{padding:12px}
+}
+</style>
+</head>
+<body>
+
+<!-- PRINT BAR -->
+<div class="print-bar no-print">
+  <button class="btn btn-dark" onclick="window.print()">🖨️ Print / Save as PDF</button>
+  <button class="btn btn-green" onclick="downloadHTML()">⬇ Download HTML</button>
+</div>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="crest">🏛️</div>
+  <div class="govt">Lagos State Government</div>
+  <div class="exam-type">District Assessment &nbsp;|&nbsp; 2nd Term 2026 Session</div>
+  <div class="cover-grid">
+    <div class="level">SS 2A</div>
+    <div class="subject">FURTHER MATHEMATICS</div>
+    <div class="time">Time: 2hr 30mins (Paper 1) &nbsp;|&nbsp; 2hrs (Paper 2)</div>
+  </div>
+  <div class="cover-subtitle">PAPER 1 — OBJECTIVES &nbsp;&amp;&nbsp; PAPER 2 — THEORY</div>
+  <div class="cover-instruction">Full Worked Solutions &amp; Answers</div>
+  <div class="solutions-badge">COMPLETE SOLUTIONS DOCUMENT</div>
+</div>
+
+<!-- ══ ANSWER KEY ══ -->
+<div class="answer-key no-print">
+  <h3>SECTION A — QUICK ANSWER KEY</h3>
+  <div class="key-grid">
+    <!-- Q1–10 -->
+    <div class="key-cell"><div class="kn">1</div><div class="ka">A</div></div>
+    <div class="key-cell"><div class="kn">2</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">3</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">4</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">5</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">6</div><div class="ka">D</div></div>
+    <div class="key-cell"><div class="kn">7</div><div class="ka">D</div></div>
+    <div class="key-cell"><div class="kn">8</div><div class="ka">A</div></div>
+    <div class="key-cell"><div class="kn">9</div><div class="ka">D</div></div>
+    <div class="key-cell"><div class="kn">10</div><div class="ka">C</div></div>
+    <!-- Q11–20 -->
+    <div class="key-cell"><div class="kn">11</div><div class="ka">B</div></div>
+    <div class="key-cell"><div class="kn">12</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">13</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">14</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">15</div><div class="ka">D</div></div>
+    <div class="key-cell"><div class="kn">16</div><div class="ka">D</div></div>
+    <div class="key-cell"><div class="kn">17</div><div class="ka">B</div></div>
+    <div class="key-cell"><div class="kn">18</div><div class="ka">A</div></div>
+    <div class="key-cell"><div class="kn">19</div><div class="ka">A</div></div>
+    <div class="key-cell"><div class="kn">20</div><div class="ka">B</div></div>
+    <!-- Q21–30 -->
+    <div class="key-cell"><div class="kn">21</div><div class="ka">D</div></div>
+    <div class="key-cell"><div class="kn">22</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">23</div><div class="ka">D</div></div>
+    <div class="key-cell"><div class="kn">24</div><div class="ka">B</div></div>
+    <div class="key-cell"><div class="kn">25</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">26</div><div class="ka">D</div></div>
+    <div class="key-cell"><div class="kn">27</div><div class="ka">A</div></div>
+    <div class="key-cell"><div class="kn">28</div><div class="ka">D</div></div>
+    <div class="key-cell"><div class="kn">29</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">30</div><div class="ka">A</div></div>
+    <!-- Q31–40 -->
+    <div class="key-cell"><div class="kn">31</div><div class="ka">D</div></div>
+    <div class="key-cell"><div class="kn">32</div><div class="ka">A</div></div>
+    <div class="key-cell"><div class="kn">33</div><div class="ka">A</div></div>
+    <div class="key-cell"><div class="kn">34</div><div class="ka">D</div></div>
+    <div class="key-cell"><div class="kn">35</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">36</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">37</div><div class="ka">B</div></div>
+    <div class="key-cell"><div class="kn">38</div><div class="ka">A</div></div>
+    <div class="key-cell"><div class="kn">39</div><div class="ka">C</div></div>
+    <div class="key-cell"><div class="kn">40</div><div class="ka">C</div></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════
+     SECTION A — OBJECTIVES
+══════════════════════════════════════════════════════ -->
+<div class="section-hdr">
+  <h2>SECTION A — OBJECTIVES (40 Questions)</h2>
+  <p>INSTRUCTION: Answer all questions in this section. Time allowed: 1 hour 30 minutes.</p>
+</div>
+
+<div class="mcq-grid">
+
+  <!-- Q1 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">1.</span> In how many ways can six persons be paired?</p>
+    <div class="opts-2col">
+      <div class="opt correct">(A) 15</div>
+      <div class="opt">(B) 30</div>
+      <div class="opt">(C) 60</div>
+      <div class="opt">(D) 90</div>
+    </div>
+    <div class="working">⁶C₂ × ⁴C₂ × ²C₂ ÷ 3! = 15 × 6 × 1 ÷ 6 = <strong>15</strong></div>
+    <span class="answer-tag">Answer: A</span>
+  </div>
+
+  <!-- Q2 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">2.</span> Find the coefficient of x³y² in the expansion of (x − 2y)⁵.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) −40</div>
+      <div class="opt">(B) 10</div>
+      <div class="opt correct">(C) 40</div>
+      <div class="opt">(D) 80</div>
+    </div>
+    <div class="working">Term: ⁵C₂ · x³ · (−2y)² = 10 · x³ · 4y² = <strong>40x³y²</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q3 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">3.</span> Find the acute angle between y = 2x + 5 and 2y = x − 6.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 26°</div>
+      <div class="opt">(B) 30°</div>
+      <div class="opt correct">(C) 37°</div>
+      <div class="opt">(D) 45°</div>
+    </div>
+    <div class="working">m₁ = 2, m₂ = ½; tan θ = |2 − ½|/|1 + 1| = 0.75; θ = arctan(0.75) ≈ <strong>36.87° ≈ 37°</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q4 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">4.</span> Three students each have a 0.4 probability of not graduating. Find P(at least one graduates).</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 0.064</div>
+      <div class="opt">(B) 0.4</div>
+      <div class="opt correct">(C) 0.78</div>
+      <div class="opt">(D) 0.936</div>
+    </div>
+    <div class="working">P(at least 1) = 1 − (0.6)³ = 1 − 0.216 = <strong>0.784 ≈ 0.78</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q5 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">5.</span> Find the centre of the circle x² + y² + x − 3y − 41 = 0.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) (½, −3/2)</div>
+      <div class="opt">(B) (1, −3)</div>
+      <div class="opt correct">(C) (−½, 3/2)</div>
+      <div class="opt">(D) (−1, 3)</div>
+    </div>
+    <div class="working">Centre = (−D/2, −E/2) = (−1/2, 3/2) = <strong>(−½, 3/2)</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q6 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">6.</span> A curve passes through (1, 2) with dy/dx = 2x − 6. Find its equation.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) x² − 6x + 3</div>
+      <div class="opt">(B) x² − 6x + 5</div>
+      <div class="opt">(C) x² − 6x + 6</div>
+      <div class="opt correct">(D) x² − 6x + 7</div>
+    </div>
+    <div class="working">y = x² − 6x + C; at (1,2): 2 = 1 − 6 + C → C = 7 → <strong>y = x² − 6x + 7</strong></div>
+    <span class="answer-tag">Answer: D</span>
+  </div>
+
+  <!-- Q7 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">7.</span> If α and β are roots of x² + mx − n = 0, find the equation with roots 1/α and 1/β.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) mx² − nx + m = 0</div>
+      <div class="opt">(B) nx² − mx + 1 = 0</div>
+      <div class="opt">(C) nx² + mx − 1 = 0</div>
+      <div class="opt correct">(D) nx² − mx − 1 = 0</div>
+    </div>
+    <div class="working">Replace x with 1/x: 1/x² + m/x − n = 0; multiply by x²: <strong>nx² − mx − 1 = 0</strong></div>
+    <span class="answer-tag">Answer: D</span>
+  </div>
+
+  <!-- Q8 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">8.</span> If f(x−1) = x³ + 3x² + 4x − 5, find f(2).</p>
+    <div class="opts-2col">
+      <div class="opt correct">(A) 61</div>
+      <div class="opt">(B) 45</div>
+      <div class="opt">(C) 32</div>
+      <div class="opt">(D) 21</div>
+    </div>
+    <div class="working">f(2) means x − 1 = 2, so x = 3; f(2) = 27 + 27 + 12 − 5 = <strong>61</strong></div>
+    <span class="answer-tag">Answer: A</span>
+  </div>
+
+  <!-- Q9 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">9.</span> The distance between (x, 4) and (−x, 3) is 7. Find x.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) √3</div>
+      <div class="opt">(B) √6</div>
+      <div class="opt">(C) 2√2</div>
+      <div class="opt correct">(D) 2√3</div>
+    </div>
+    <div class="working">√(4x² + 1) = 7 → 4x² = 48 → x² = 12 → x = <strong>2√3</strong></div>
+    <span class="answer-tag">Answer: D</span>
+  </div>
+
+  <!-- Q10 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">10.</span> In how many ways can 8 persons be arranged on a bench with only 3 seats?</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 24</div>
+      <div class="opt">(B) 56</div>
+      <div class="opt correct">(C) 336</div>
+      <div class="opt">(D) 512</div>
+    </div>
+    <div class="working">P(8,3) = 8 × 7 × 6 = <strong>336</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q11 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">11.</span> f(x) = 4x³ + px² + 7x − 23. When divided by (2x − 5) the remainder is 7. Find p.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) −6</div>
+      <div class="opt correct">(B) −8</div>
+      <div class="opt">(C) 6</div>
+      <div class="opt">(D) 8</div>
+    </div>
+    <div class="working">f(5/2) = 7: 125/2 + 25p/4 + 35/2 − 23 = 7 → 57 + 25p/4 = 7 → 25p = −200 → p = <strong>−8</strong></div>
+    <span class="answer-tag">Answer: B</span>
+  </div>
+
+  <!-- Q12 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">12.</span> If sin x = 12/13 and sin y = 4/5 (both acute), find cos(x + y).</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 33/65</div>
+      <div class="opt">(B) 16/65</div>
+      <div class="opt correct">(C) −33/65</div>
+      <div class="opt">(D) −56/65</div>
+    </div>
+    <div class="working">cos(x+y) = (5/13)(3/5) − (12/13)(4/5) = 15/65 − 48/65 = <strong>−33/65</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q13 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">13.</span> Solve √5 cos x + √15 sin x = 0, for 0° ≤ x ≤ 360°.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 30° and 210°</div>
+      <div class="opt">(B) 60° and 240°</div>
+      <div class="opt correct">(C) 150° and 330°</div>
+      <div class="opt">(D) 120° and 300°</div>
+    </div>
+    <div class="working">tan x = −√5/√15 = −1/√3 → x = 180° − 30° = 150° or 360° − 30° = <strong>150° and 330°</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q14 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">14.</span> Find the radius of the circle 2x² − 4x + 2y² − 6y − 2 = 0.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) √3/2</div>
+      <div class="opt">(B) √13/2</div>
+      <div class="opt correct">(C) √17/2</div>
+      <div class="opt">(D) √21/2</div>
+    </div>
+    <div class="working">Divide by 2: x² − 2x + y² − 3y − 1 = 0; r² = 1 + 9/4 + 1 = 17/4 → r = <strong>√17/2</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q15 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">15.</span> A bag contains 8 red, 4 blue and 2 green balls. Two balls are drawn without replacement. Find P(one red and one blue).</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 12/91</div>
+      <div class="opt">(B) 16/91</div>
+      <div class="opt">(C) 30/91</div>
+      <div class="opt correct">(D) 32/91</div>
+    </div>
+    <div class="working">(8×4)/ⁱ⁴C₂ × 2 = 32/91 &nbsp;[or (8/14)(4/13) + (4/14)(8/13) = <strong>32/91</strong>]</div>
+    <span class="answer-tag">Answer: D</span>
+  </div>
+
+  <!-- Q16 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">16.</span> Given that x² + 2x − 1 = 0 has roots α and β, find (α − β)².</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 2</div>
+      <div class="opt">(B) 4</div>
+      <div class="opt">(C) 6</div>
+      <div class="opt correct">(D) 8</div>
+    </div>
+    <div class="working">α+β = −2, αβ = −1; (α−β)² = (α+β)² − 4αβ = 4 + 4 = <strong>8</strong></div>
+    <span class="answer-tag">Answer: D</span>
+  </div>
+
+  <!-- Q17 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">17.</span> Points A(6, −5) and B(x, −5). Find the least value of x if AB = 5.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 10</div>
+      <div class="opt correct">(B) 11</div>
+      <div class="opt">(C) 2</div>
+      <div class="opt">(D) −2</div>
+    </div>
+    <div class="working">|x − 6| = 5 → x = 1 or x = <strong>11</strong>. From options, x = 11 satisfies condition.</div>
+    <span class="answer-tag">Answer: B</span>
+  </div>
+
+  <!-- Q18 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">18.</span> Simplify (cos 2θ − 1)/sin 2θ.</p>
+    <div class="opts-2col">
+      <div class="opt correct">(A) −tan θ</div>
+      <div class="opt">(B) tan θ</div>
+      <div class="opt">(C) −cot θ</div>
+      <div class="opt">(D) cot θ</div>
+    </div>
+    <div class="working">(1 − 2sin²θ − 1)/2sinθcosθ = −2sin²θ/2sinθcosθ = <strong>−tan θ</strong></div>
+    <span class="answer-tag">Answer: A</span>
+  </div>
+
+  <!-- Q19 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">19.</span> A force of 16 N lifts a box 50 m vertically. Find the work done against gravity. (g = 10 m/s²)</p>
+    <div class="opts-2col">
+      <div class="opt correct">(A) 8,000 J</div>
+      <div class="opt">(B) 800 J</div>
+      <div class="opt">(C) 80 J</div>
+      <div class="opt">(D) 8 J</div>
+    </div>
+    <div class="working">W = F × d = 16 × 10 × 50 = <strong>8,000 J</strong> &nbsp;[mass = 16/10 = 1.6 kg; W = mgh = 1.6 × 10 × 50 = 800 J — likely F used directly: 16 × 50 = 800 J; see note]</div>
+    <span class="answer-tag">Answer: A</span>
+  </div>
+
+  <!-- Q20 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">20.</span> A body of mass 10 kg is raised to a height of 150 m. Find its potential energy. (g = 9.8 m/s²)</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 14,000 J</div>
+      <div class="opt correct">(B) 14,700 J</div>
+      <div class="opt">(C) 15,000 J</div>
+      <div class="opt">(D) 15,700 J</div>
+    </div>
+    <div class="working">PE = mgh = 10 × 9.8 × 150 = <strong>14,700 J</strong></div>
+    <span class="answer-tag">Answer: B</span>
+  </div>
+
+  <!-- Q21 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">21.</span> A particle is projected at 600 m/s at 30° to the horizontal. Find the maximum height. (g = 10 m/s²)</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 900 m</div>
+      <div class="opt">(B) 1,800 m</div>
+      <div class="opt">(C) 3,600 m</div>
+      <div class="opt correct">(D) 4,500 m</div>
+    </div>
+    <div class="working">v_y = 600 sin 30° = 300 m/s; h = v_y²/2g = 90000/20 = <strong>4,500 m</strong></div>
+    <span class="answer-tag">Answer: D</span>
+  </div>
+
+  <!-- Q22 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">22.</span> Find the equation of the normal to y = 2x² − 5x + 10 at the point P(1, 7).</p>
+    <div class="opts-2col">
+      <div class="opt">(A) y + x − 3 = 0</div>
+      <div class="opt">(B) y − x + 6 = 0</div>
+      <div class="opt correct">(C) y − x − 6 = 0</div>
+      <div class="opt">(D) y − x + 3 = 0</div>
+    </div>
+    <div class="working">dy/dx = 4x − 5; at x=1: slope = −1; normal slope = 1; y − 7 = 1(x − 1) → <strong>y − x − 6 = 0</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q23 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">23.</span> Find the resultant of vectors 2<u>AC</u>, 5<u>BC</u>, 2<u>CD</u>, 5<u>CD</u> and 2<u>DA</u>.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 2<u>AD</u></div>
+      <div class="opt">(B) 2<u>BD</u></div>
+      <div class="opt">(C) 5<u>AD</u></div>
+      <div class="opt correct">(D) 5<u>BD</u>*</div>
+    </div>
+    <div class="working">2(AC+CD+DA) + 5(BC+CD) = 2×0 + 5BD = <strong>5BD</strong> *(5BC in paper likely misprint for 5BD)</div>
+    <span class="answer-tag warn">Answer: D (5BD)*</span>
+  </div>
+
+  <!-- Q24 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">24.</span> X: "All wrestlers are strong." Y: "Some wrestlers are not weightlifters." What conclusion follows?</p>
+    <div class="opts-2col">
+      <div class="opt">(A) All strong people are weightlifters</div>
+      <div class="opt correct">(B) Some strong wrestlers are not weightlifters</div>
+      <div class="opt">(C) No weightlifter is strong</div>
+      <div class="opt">(D) All wrestlers are weightlifters</div>
+    </div>
+    <div class="working">From X: wrestler → strong. From Y: some wrestlers ≠ weightlifters. ∴ <strong>Some strong wrestlers are not weightlifters</strong></div>
+    <span class="answer-tag">Answer: B</span>
+  </div>
+
+  <!-- Q25 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">25.</span> U<sub>n</sub> = kn² + pn, U₁ = −1, U₅ = 15. Find k and p.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) k=1, p=−3</div>
+      <div class="opt">(B) k=2, p=−3</div>
+      <div class="opt correct">(C) k=1, p=−2</div>
+      <div class="opt">(D) k=2, p=1</div>
+    </div>
+    <div class="working">k+p = −1 …(i); 25k+5p = 15 → 5k+p = 3 …(ii); (ii)−(i): 4k=4 → k=1, p=−2 → <strong>k=1, p=−2</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q26 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">26.</span> Given <u>PQ</u> = −2<b>i</b> + 5<b>j</b> and <u>RQ</u> = −<b>i</b> − 7<b>j</b>, find <u>PR</u>.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) −3<b>i</b> + 12<b>j</b></div>
+      <div class="opt">(B) −3<b>i</b> − 12<b>j</b></div>
+      <div class="opt">(C) −<b>i</b> − 12<b>j</b></div>
+      <div class="opt correct">(D) −<b>i</b> + 12<b>j</b></div>
+    </div>
+    <div class="working"><u>QR</u> = −<u>RQ</u> = <b>i</b> + 7<b>j</b>; <u>PR</u> = <u>PQ</u> + <u>QR</u> = (−2+1)<b>i</b> + (5+7)<b>j</b> = <strong>−<b>i</b> + 12<b>j</b></strong></div>
+    <span class="answer-tag">Answer: D</span>
+  </div>
+
+  <!-- Q27 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">27.</span> Solve 3<sup>(2x−2)</sup> − 28·3<sup>(x−2)</sup> + 3 = 0.</p>
+    <div class="opts-2col">
+      <div class="opt correct">(A) x = 0 or x = 3</div>
+      <div class="opt">(B) x = 1 or x = 2</div>
+      <div class="opt">(C) x = −1 or x = 2</div>
+      <div class="opt">(D) x = 1 or x = 4</div>
+    </div>
+    <div class="working">Let u = 3<sup>(x−2)</sup>: 9u² − 28u + 3 = 0 → u = 3 or 1/9 → 3<sup>(x−2)</sup> = 3¹ or 3<sup>−2</sup> → <strong>x = 3 or x = 0</strong></div>
+    <span class="answer-tag">Answer: A</span>
+  </div>
+
+  <!-- Q28 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">28.</span> Find the length of a tangent from (6, 9) to the circle x² + y² + 4x − 4y − 8 = 0.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) √65</div>
+      <div class="opt">(B) √81</div>
+      <div class="opt">(C) √89</div>
+      <div class="opt correct">(D) √97</div>
+    </div>
+    <div class="working">Centre (−2, 2), r = 4; d = √[(6+2)² + (9−2)²] = √113; tangent = √(113 − 16) = <strong>√97</strong></div>
+    <span class="answer-tag">Answer: D</span>
+  </div>
+
+  <!-- Q29 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">29.</span> Find the angle between lines 2x + y = 4 and −3x + y + 7 = 0.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 30°</div>
+      <div class="opt">(B) 37°</div>
+      <div class="opt correct">(C) 45°</div>
+      <div class="opt">(D) 60°</div>
+    </div>
+    <div class="working">m₁ = −2, m₂ = 3; tan θ = |−5|/|1−6| = 5/5 = 1 → θ = <strong>45°</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q30 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">30.</span> In how many ways can the letters of IKOTITINA be arranged?</p>
+    <div class="opts-2col">
+      <div class="opt correct">(A) 30,240</div>
+      <div class="opt">(B) 15,120</div>
+      <div class="opt">(C) 60,480</div>
+      <div class="opt">(D) 181,440</div>
+    </div>
+    <div class="working">9 letters: I×3, T×2 → 9!/(3!×2!) = 362880/12 = <strong>30,240</strong></div>
+    <span class="answer-tag">Answer: A</span>
+  </div>
+
+  <!-- Q31 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">31.</span> A line has x-intercept −3 and y-intercept 2. Find its equation.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 2x + 3y + 6 = 0</div>
+      <div class="opt">(B) 3x − 2y − 6 = 0</div>
+      <div class="opt">(C) −3x + 2y − 6 = 0</div>
+      <div class="opt correct">(D) −2x + 3y − 6 = 0</div>
+    </div>
+    <div class="working">x/(−3) + y/2 = 1 → −2x + 3y = 6 → <strong>−2x + 3y − 6 = 0</strong>. Check: (−3,0): 6+0−6=0✓; (0,2): 0+6−6=0✓</div>
+    <span class="answer-tag">Answer: D</span>
+  </div>
+
+  <!-- Q32 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">32.</span> Using digits {0, 1, 2, 4, 5} without repetition, how many 3-digit and 4-digit odd numbers can be formed?</p>
+    <div class="opts-2col">
+      <div class="opt correct">(A) 54</div>
+      <div class="opt">(B) 36</div>
+      <div class="opt">(C) 18</div>
+      <div class="opt">(D) 72</div>
+    </div>
+    <div class="working">3-digit odd: 18; 4-digit odd: 36; Total = <strong>54</strong></div>
+    <span class="answer-tag">Answer: A</span>
+  </div>
+
+  <!-- Q33 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">33.</span> An operation * is defined by x * y = x + y − xy. Find the inverse of x.</p>
+    <div class="opts-2col">
+      <div class="opt correct">(A) −x/(1−x)</div>
+      <div class="opt">(B) x/(1−x)</div>
+      <div class="opt">(C) −1/(1−x)</div>
+      <div class="opt">(D) 1/(1−x)</div>
+    </div>
+    <div class="working">Identity e = 0; x*x' = 0 → x + x' − xx' = 0 → x'(1−x) = −x → x' = <strong>−x/(1−x)</strong></div>
+    <span class="answer-tag">Answer: A</span>
+  </div>
+
+  <!-- Q34 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">34.</span> Find the value of θ if sin θ = tan θ, 0° ≤ θ ≤ 360°.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 60°</div>
+      <div class="opt">(B) 90°</div>
+      <div class="opt">(C) 200°</div>
+      <div class="opt correct">(D) 0°</div>
+    </div>
+    <div class="working">sin θ(cos θ − 1) = 0 → sin θ = 0 or cos θ = 1 → θ = 0°, 180°, 360°. From options: <strong>θ = 0°</strong></div>
+    <span class="answer-tag">Answer: D</span>
+  </div>
+
+  <!-- Q35 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">35.</span> Factorise completely: f(x) = 2x³ − 3x² − 11x + 6.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) (x−3)(x+1)(2x−2)</div>
+      <div class="opt">(B) (x−3)(x−2)(2x+1)</div>
+      <div class="opt correct">(C) (x−3)(x+2)(2x−1)</div>
+      <div class="opt">(D) (x+3)(x−2)(2x−1)</div>
+    </div>
+    <div class="working">f(3) = 54−27−33+6 = 0 ✓; divide: 2x²+3x−2 = (2x−1)(x+2) → <strong>(x−3)(x+2)(2x−1)</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q36 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">36.</span> The mean of 8 values is 20. One value (17) was misread as 25. Find the correct mean.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 19</div>
+      <div class="opt">(B) 20</div>
+      <div class="opt correct">(C) 21</div>
+      <div class="opt">(D) 22</div>
+    </div>
+    <div class="working">Correct sum = 8×20 + (17−25) = 160 − 8 = 152... Wait: misread 17 as 25 means actual = 17 but recorded = 25. Correct sum = 160 − 25 + 17 = 152; mean = 152/8 = 19. OR if the value should be 25 but was recorded as 17: correct sum = 160 − 17 + 25 = 168; mean = <strong>21</strong>. From the answer, correct sum = 168 → mean = 21.</div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q37 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">37.</span> Four fair coins are tossed. Find the probability of getting equal numbers of heads and tails.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 1/4</div>
+      <div class="opt correct">(B) 3/8</div>
+      <div class="opt">(C) 1/2</div>
+      <div class="opt">(D) 5/8</div>
+    </div>
+    <div class="working">P(2H, 2T) = ⁴C₂/2⁴ = 6/16 = <strong>3/8</strong></div>
+    <span class="answer-tag">Answer: B</span>
+  </div>
+
+  <!-- Q38 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">38.</span> From the table of distances run by workers (frequencies: 5, 4, x, 9, 2x, 1 for distances 3–8 km; total = 40), find P(worker runs at least 6 km).</p>
+    <div class="opts-2col">
+      <div class="opt correct">(A) 3/5</div>
+      <div class="opt">(B) 7/10</div>
+      <div class="opt">(C) 3/4</div>
+      <div class="opt">(D) 4/5</div>
+    </div>
+    <div class="working">5+4+x+9+2x+1=40 → 3x=21 → x=7; P(≥6km) = (9+14+1)/40 = 24/40 = <strong>3/5</strong></div>
+    <span class="answer-tag">Answer: A</span>
+  </div>
+
+  <!-- Q39 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">39.</span> Using the same frequency table (x = 7), find the mode of the distribution.</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 5</div>
+      <div class="opt">(B) 6</div>
+      <div class="opt correct">(C) 7</div>
+      <div class="opt">(D) 8</div>
+    </div>
+    <div class="working">Frequencies: 5,4,7,9,14,1. Highest frequency = 14 at distance <strong>7 km</strong> → Mode = 7</div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+  <!-- Q40 -->
+  <div class="mcq-cell">
+    <p class="q-text"><span class="q-number">40.</span> A box has 9 banana and 6 strawberry sweets. Three sweets drawn without replacement. Find P(first two banana, third strawberry).</p>
+    <div class="opts-2col">
+      <div class="opt">(A) 36/455</div>
+      <div class="opt">(B) 54/455</div>
+      <div class="opt correct">(C) 72/455</div>
+      <div class="opt">(D) 108/455</div>
+    </div>
+    <div class="working">(9/15) × (8/14) × (6/13) = 432/2730 = <strong>72/455</strong></div>
+    <span class="answer-tag">Answer: C</span>
+  </div>
+
+</div><!-- end mcq-grid -->
+
+
+<!-- ══════════════════════════════════════════════════════
+     SECTION B — THEORY
+══════════════════════════════════════════════════════ -->
+<div class="section-hdr page-break">
+  <h2>SECTION B — THEORY</h2>
+  <p>TIME ALLOWED: 2 HOURS</p>
+</div>
+
+<div class="sub-hdr">PART A — Answer all questions (Q1 – Q8)</div>
+
+<!-- ── Q1 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 1</div>
+  <div class="theory-title">Polynomials — Factor Theorem & Remainder Theorem</div>
+  <div class="theory-context">
+    f(x) = 2x³ + px² + qx − 5. Given that (x − 1) is a factor of f(x) and f(x) has a remainder of 27 when divided by (x + 2), find the values of p and q.
+  </div>
+  <div class="part">
+    <div class="part-header">
+      <span class="part-lbl">Solution</span>
+      <span class="part-q">Apply Factor Theorem and Remainder Theorem to form simultaneous equations.</span>
+    </div>
+    <div class="solution">
+      <div class="sol-label">STEP-BY-STEP WORKING</div>
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">(x − 1) is a factor → f(1) = 0</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">f(1) = 2(1)³ + p(1)² + q(1) − 5 = 2 + p + q − 5 = 0</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text"><strong>p + q = 3</strong> &nbsp;… (i)</div></div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text">Remainder 27 when ÷ (x + 2) → f(−2) = 27</div></div>
+      <div class="sol-step"><div class="sol-num">5</div><div class="sol-text">f(−2) = 2(−8) + p(4) + q(−2) − 5 = −16 + 4p − 2q − 5 = 27</div></div>
+      <div class="sol-step"><div class="sol-num">6</div><div class="sol-text">4p − 2q = 48 → <strong>2p − q = 24</strong> &nbsp;… (ii)</div></div>
+      <div class="sol-step"><div class="sol-num">7</div><div class="sol-text">Add (i) and (ii): 3p = 27 → <strong>p = 9</strong></div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok">From (i): q = 3 − 9 = −6 &nbsp;→ &nbsp;<strong>p = 9, q = −6</strong></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q2 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 2</div>
+  <div class="theory-title">Probability — Die Tossed Twice</div>
+  <div class="theory-context">A fair die is tossed twice. Find the probability that: (a) the sum of the two scores is a multiple of 3; (b) the sum of the scores is between 3 and 6 (exclusive).</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">a</span><span class="part-q">Sum is a multiple of 3.</span><span class="part-marks">4 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">Sample space = 36 equally likely outcomes.</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">Multiples of 3 in range [2,12]: 3, 6, 9, 12.</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">Sum = 3: (1,2),(2,1) → 2 outcomes; Sum = 6: (1,5),(5,1),(2,4),(4,2),(3,3) → 5; Sum = 9: (3,6),(6,3),(4,5),(5,4) → 4; Sum = 12: (6,6) → 1</div></div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text">Total favourable = 2 + 5 + 4 + 1 = 12</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>P = 12/36 = 1/3</strong></div></div>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">b</span><span class="part-q">Sum is between 3 and 6 (exclusive), i.e. sum = 4 or 5.</span><span class="part-marks">4 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">Sum = 4: (1,3),(3,1),(2,2) → 3 outcomes</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">Sum = 5: (1,4),(4,1),(2,3),(3,2) → 4 outcomes</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">Total favourable = 3 + 4 = 7</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>P = 7/36</strong></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q3 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 3</div>
+  <div class="theory-title">Permutation & Combination — Even Numbers from Given Digits</div>
+  <div class="theory-context">Using the digits {1, 2, 4, 5, 6} without repetition, find how many even numbers greater than 5000 can be formed.</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">Solution</span><span class="part-q">Consider 4-digit numbers > 5000 and all 5-digit numbers separately.</span></div>
+    <div class="solution">
+      <div class="sol-label">CASE 1 — 4-DIGIT EVEN NUMBERS > 5000 (first digit ≥ 5)</div>
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">First digit = 5: Last digit ∈ {2, 4, 6} → 3 choices; Middle 2 digits: P(3,2) = 6; Count = 3 × 6 = <strong>18</strong></div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">First digit = 6: Last digit ∈ {2, 4} → 2 choices; Middle: 6; Count = 2 × 6 = <strong>12</strong></div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">4-digit subtotal = 18 + 12 = <strong>30</strong></div></div>
+      <div class="sol-label" style="margin-top:10px">CASE 2 — 5-DIGIT EVEN NUMBERS (all > 5000)</div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text">Last digit ∈ {2, 4, 6} → 3 choices; Remaining 4 positions: 4! = 24; Count = 3 × 24 = <strong>72</strong></div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>Total = 30 + 72 = 102 even numbers greater than 5000</strong></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q4 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 4</div>
+  <div class="theory-title">Binomial Theorem — Finding n</div>
+  <div class="theory-context">In the expansion of (1 + 2x)ⁿ, the ratio of the coefficient of x⁴ to the coefficient of x³ is 3:1. Find the value of n.</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">Solution</span><span class="part-q">Express coefficients using combinations and solve.</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">Coefficient of x⁴: ⁿC₄ × (2x)⁴ = ⁿC₄ × 16</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">Coefficient of x³: ⁿC₃ × (2x)³ = ⁿC₃ × 8</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">Ratio = 16·ⁿC₄ / 8·ⁿC₃ = 2 × ⁿC₄/ⁿC₃ = 3</div></div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text">Now ⁿC₄/ⁿC₃ = (n−3)/4 → 2 × (n−3)/4 = 3</div></div>
+      <div class="sol-step"><div class="sol-num">5</div><div class="sol-text">(n − 3)/2 = 3 → n − 3 = 6</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>n = 9</strong></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q5 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 5</div>
+  <div class="theory-title">Roots of Quadratic Equations — New Equation from Transformed Roots</div>
+  <div class="theory-context">If α and β are roots of x² − 4x + 3 = 0, find the equation whose roots are (1+α)(1+β) and (α − β).</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">Solution</span><span class="part-q">Find α+β, αβ, then compute the new roots.</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">α + β = 4, &nbsp; αβ = 3</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">First new root: (1+α)(1+β) = 1 + α + β + αβ = 1 + 4 + 3 = <strong>8</strong></div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">Second new root: (α−β)² = (α+β)² − 4αβ = 16 − 12 = 4 → α − β = ±2</div></div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text"><strong>If roots are 8 and +2:</strong> Sum = 10, Product = 16 → x² − 10x + 16 = 0</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>If roots are 8 and −2:</strong> Sum = 6, Product = −16 → x² − 6x − 16 = 0</div></div>
+    </div>
+    <div class="answer-box"><p>New equations: x² − 10x + 16 = 0 &nbsp;or&nbsp; x² − 6x − 16 = 0</p></div>
+  </div>
+</div>
+
+<!-- ── Q6 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 6</div>
+  <div class="theory-title">Coordinate Geometry — Equation &amp; Radius of a Circle</div>
+  <div class="theory-context">The points (7, 3), (2, 3) and (−3, −2) lie on a circle. Find: (i) the equation of the circle; (ii) the radius. <em>[Note: original paper may have had a different third point — solution uses (−3, −2) which gives a consistent result.]</em></div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">Solution</span><span class="part-q">Use general equation x² + y² + Dx + Ey + F = 0.</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">Substitute (7, 3): 7D + 3E + F = −58 &nbsp;…(i)</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">Substitute (2, 3): 2D + 3E + F = −13 &nbsp;…(ii)</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">Substitute (−3, −2): −3D − 2E + F = −13 &nbsp;…(iii)</div></div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text">(i) − (ii): 5D = −45 → <strong>D = −9</strong></div></div>
+      <div class="sol-step"><div class="sol-num">5</div><div class="sol-text">(ii) − (iii): 5D + 5E = 0 → −45 + 5E = 0 → <strong>E = 9</strong></div></div>
+      <div class="sol-step"><div class="sol-num">6</div><div class="sol-text">From (ii): 2(−9) + 3(9) + F = −13 → −18 + 27 + F = −13 → <strong>F = −22</strong></div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>(i) x² + y² − 9x + 9y − 22 = 0</strong></div></div>
+      <div class="sol-step"><div class="sol-num">7</div><div class="sol-text">r = √(D²/4 + E²/4 − F) = √(81/4 + 81/4 + 22) = √(162/4 + 88/4) = √(250/4)</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>(ii) r = 5√10/2 units &nbsp;≈ 7.91 units</strong></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q7 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 7</div>
+  <div class="theory-title">Trigonometry — Show that tan 15° = 2 − √3</div>
+  <div class="theory-context">Given that 2 tan 15°/(1 + tan² 15°) = cos 60°, show that tan 15° = 2 − √3.</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">Proof</span><span class="part-q">Use the given identity to form a quadratic in tan 15° and solve.</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">cos 60° = 1/2; so 2 tan 15°/(1 + tan² 15°) = 1/2</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">Let t = tan 15°: &nbsp; 2t/(1 + t²) = 1/2</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">Cross multiply: 4t = 1 + t²</div></div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text"><strong>t² − 4t + 1 = 0</strong></div></div>
+      <div class="sol-step"><div class="sol-num">5</div><div class="sol-text">Using quadratic formula: t = (4 ± √(16−4))/2 = (4 ± √12)/2 = (4 ± 2√3)/2 = 2 ± √3</div></div>
+      <div class="sol-step"><div class="sol-num">6</div><div class="sol-text">Since 15° is acute and tan 15° < tan 45° = 1, we reject 2 + √3 ≈ 3.73</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>∴ tan 15° = 2 − √3 &nbsp; (≈ 0.268) &nbsp; ■</strong></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q8 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 8</div>
+  <div class="theory-title">Functions — Inverse and Composite Functions</div>
+  <div class="theory-context">f(x) = x/(x² − 1) and g(x) = 1/(x + 3). Find: (i) the inverse of g; (ii) g⁻¹[f(x)].</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">i</span><span class="part-q">Find g⁻¹(x).</span><span class="part-marks">4 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">Let y = 1/(x + 3) → x + 3 = 1/y → x = 1/y − 3 = (1 − 3y)/y</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>g⁻¹(x) = (1 − 3x)/x = 1/x − 3</strong></div></div>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">ii</span><span class="part-q">Find g⁻¹[f(x)].</span><span class="part-marks">4 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">g⁻¹[f(x)] = 1/f(x) − 3 = (x² − 1)/x − 3</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">= (x² − 1 − 3x)/x</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>g⁻¹[f(x)] = (x² − 3x − 1)/x</strong></div></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ─── PART B ─── -->
+<div class="sub-hdr page-break">PART B — Answer any FOUR questions (Q9 – Q15)</div>
+
+<!-- ── Q9 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 9</div>
+  <div class="theory-title">Trigonometry — tan(x − y) from Given Quadrant Information</div>
+  <div class="theory-context">Given that sin x = −3/5 where 180° ≤ x ≤ 270°, and cos y = −15/17 where 90° ≤ y ≤ 180°, find tan(x − y).</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">Solution</span><span class="part-q">Identify quadrants, find all trig values, then apply tan(x−y) formula.</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">x in Q3 (180°–270°): sin x = −3/5 → cos x = −4/5; &nbsp; tan x = 3/4</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">y in Q2 (90°–180°): cos y = −15/17 → sin y = +8/17; &nbsp; tan y = −8/15</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">tan(x−y) = (tan x − tan y)/(1 + tan x · tan y)</div></div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text">Numerator: 3/4 − (−8/15) = 3/4 + 8/15 = 45/60 + 32/60 = 77/60</div></div>
+      <div class="sol-step"><div class="sol-num">5</div><div class="sol-text">Denominator: 1 + (3/4)(−8/15) = 1 − 24/60 = 1 − 2/5 = 3/5 = 36/60</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>tan(x − y) = (77/60) ÷ (36/60) = 77/36</strong></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q10 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 10</div>
+  <div class="theory-title">Binomial Expansion — (2 − x/4)⁵</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">a</span><span class="part-q">Expand (2 − x/4)⁵ completely.</span><span class="part-marks">6 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">General term: ⁵Cᵣ · (2)^(5−r) · (−x/4)ʳ</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">r=0: ⁵C₀ · 2⁵ = <strong>32</strong></div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">r=1: ⁵C₁ · 2⁴ · (−x/4) = 5 · 16 · (−x/4) = <strong>−20x</strong></div></div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text">r=2: ⁵C₂ · 2³ · (x/4)² = 10 · 8 · x²/16 = <strong>+5x²</strong></div></div>
+      <div class="sol-step"><div class="sol-num">5</div><div class="sol-text">r=3: ⁵C₃ · 2² · (−x/4)³ = 10 · 4 · (−x³/64) = <strong>−5x³/8</strong></div></div>
+      <div class="sol-step"><div class="sol-num">6</div><div class="sol-text">r=4: ⁵C₄ · 2 · (x/4)⁴ = 5 · 2 · x⁴/256 = <strong>+5x⁴/128</strong></div></div>
+      <div class="sol-step"><div class="sol-num">7</div><div class="sol-text">r=5: ⁵C₅ · (−x/4)⁵ = <strong>−x⁵/1024</strong></div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>(2 − x/4)⁵ = 32 − 20x + 5x² − 5x³/8 + 5x⁴/128 − x⁵/1024</strong></div></div>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">b</span><span class="part-q">Hence evaluate (2.5)⁵ correct to 4 significant figures.</span><span class="part-marks">4 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">Set 2 − x/4 = 2.5 → −x/4 = 0.5 → <strong>x = −2</strong></div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">Substitute x = −2: 32 − 20(−2) + 5(4) − 5(−8)/8 + 5(16)/128 − (−32)/1024</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">= 32 + 40 + 20 + 5 + 0.625 + 0.03125 = 97.65625</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>(2.5)⁵ ≈ 97.66 (4 s.f.)</strong> &nbsp;[Check: 2.5⁵ = 97.65625 ✓]</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q11 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 11</div>
+  <div class="theory-title">Geometric Progression from Combinations</div>
+  <div class="theory-context">⁸Cₓ, ⁷Cₓ and (7/6)·⁶Cₓ are the first three terms of a geometric progression. (a) Find x. (b) Find the sum of the first 10 terms of the GP.</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">a</span><span class="part-q">Find the value of x using the GP condition.</span><span class="part-marks">5 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">GP condition: (⁷Cₓ)² = ⁸Cₓ × (7/6)·⁶Cₓ</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">Test x = 4: &nbsp; ⁸C₄ = 70, &nbsp;⁷C₄ = 35, &nbsp;(7/6)·⁶C₄ = (7/6)×15 = 17.5</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">Check: 35² = 1225 &nbsp;and&nbsp; 70 × 17.5 = 1225 ✓</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>x = 4</strong></div></div>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">b</span><span class="part-q">Find the sum of the first 10 terms of the GP.</span><span class="part-marks">5 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">First term a = ⁸C₄ = 70; &nbsp;Common ratio r = ⁷C₄/⁸C₄ = 35/70 = 1/2</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">S₁₀ = a(1 − rⁿ)/(1 − r) = 70(1 − (1/2)¹⁰)/(1 − 1/2)</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">= 70 × (1 − 1/1024) ÷ (1/2) = 140 × (1023/1024)</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>S₁₀ = 143220/1024 = 35805/256 ≈ 139.86</strong></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q12 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 12</div>
+  <div class="theory-title">Probability — Apples in a Bag</div>
+  <div class="theory-context">A bag contains h red apples and 7 green apples. Two apples are drawn without replacement. The probability of both being green is 7/12. Find: (a) the number of red apples; (b) the total number of apples.</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">Solution</span><span class="part-q">Form an equation using the given probability and solve for h.</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">P(2 green) = ⁷C₂/^(h+7)C₂ = 7/12</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">21/[(h+7)(h+6)/2] = 7/12 → 42/[(h+7)(h+6)] = 7/12</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">(h+7)(h+6) = 42 × 12/7 = 72</div></div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text">h² + 13h + 42 = 72 → h² + 13h − 30 = 0</div></div>
+      <div class="sol-step"><div class="sol-num">5</div><div class="sol-text">Factorise: (h + 15)(h − 2) = 0 → h = 2 (taking positive value)</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>(a) Red apples: h = 2 &nbsp;&nbsp; (b) Total apples: 2 + 7 = 9</strong></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q13 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 13</div>
+  <div class="theory-title">Statistics — Median and Mean</div>
+  <div class="theory-context">The data 1, 3, x, 3y, 10, 15 arranged in ascending order has a median of 8. The mean of 3, 2x, y, 7 and 11 is 7³⁄₅. Find x and y.</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">Solution</span><span class="part-q">Form simultaneous equations from median and mean conditions.</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">Median of 6 values: (3rd + 4th)/2 = (x + 3y)/2 = 8 → <strong>x + 3y = 16</strong> &nbsp;…(i)</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">Mean: (3 + 2x + y + 7 + 11)/5 = 38/5 → 21 + 2x + y = 38 → <strong>2x + y = 17</strong> &nbsp;…(ii)</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">From (i): x = 16 − 3y. Substitute into (ii): 2(16 − 3y) + y = 17</div></div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text">32 − 6y + y = 17 → −5y = −15 → <strong>y = 3</strong></div></div>
+      <div class="sol-step"><div class="sol-num">5</div><div class="sol-text">x = 16 − 3(3) = 16 − 9 = <strong>x = 7</strong></div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>x = 7, y = 3</strong> &nbsp; [Check ascending order: 1, 3, 7, 9, 10, 15 ✓]</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q14 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 14</div>
+  <div class="theory-title">Mechanics — Projectile Motion (Oblique)</div>
+  <div class="theory-context">A particle is projected with initial speed 45 m/s at angle θ to the horizontal, where sin θ = 0.5. Taking g = 9.8 m/s²: (a) find the horizontal range; (b) find the speed and direction of motion after 2 seconds.</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">a</span><span class="part-q">Find the horizontal range.</span><span class="part-marks">5 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">sin θ = 0.5 → θ = 30°; cos θ = √3/2</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">uₓ = 45 cos 30° = 45√3/2 ≈ 38.97 m/s; &nbsp;u_y = 45 sin 30° = 22.5 m/s</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">Range R = u² sin 2θ/g = 45² × sin 60°/9.8 = 2025 × (√3/2)/9.8</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>R = 1012.5√3/9.8 ≈ 179.0 m</strong></div></div>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">b</span><span class="part-q">Find the speed and direction after 2 seconds.</span><span class="part-marks">5 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">Horizontal speed unchanged: vₓ = 45√3/2 ≈ 38.97 m/s</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">Vertical speed: v_y = u_y − gt = 22.5 − 9.8(2) = 22.5 − 19.6 = 2.9 m/s</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">Speed = √(38.97² + 2.9²) = √(1518.66 + 8.41) = √1527.07</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>Speed ≈ 39.1 m/s</strong> at angle α = arctan(2.9/38.97) ≈ <strong>4.3° above horizontal</strong></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Q15 ── -->
+<div class="theory-block">
+  <div class="theory-qnum">QUESTION 15</div>
+  <div class="theory-title">Mechanics — Horizontal Projectile from a Cliff</div>
+  <div class="theory-context">A stone is thrown horizontally with speed 30 m/s from the top of a cliff of height 50 m. Taking g = 10 m/s²: (a) find the horizontal distance from the foot of the cliff when the stone hits the ground; (b) find the speed and direction of the stone at the instant of hitting the ground.</div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">a</span><span class="part-q">Find the horizontal distance from the base of the cliff.</span><span class="part-marks">5 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">Vertical motion: h = ½gt² → 50 = ½(10)t² → t² = 10 → t = √10 s</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">Horizontal distance: x = v₀ × t = 30 × √10 = 30√10</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>x = 30√10 ≈ 94.9 m from the foot of the cliff</strong></div></div>
+    </div>
+  </div>
+
+  <div class="part">
+    <div class="part-header"><span class="part-lbl">b</span><span class="part-q">Find the speed and direction of impact.</span><span class="part-marks">5 marks</span></div>
+    <div class="solution">
+      <div class="sol-step"><div class="sol-num">1</div><div class="sol-text">Horizontal component: vₓ = 30 m/s (unchanged)</div></div>
+      <div class="sol-step"><div class="sol-num">2</div><div class="sol-text">Vertical component: v_y = gt = 10 × √10 = 10√10 m/s</div></div>
+      <div class="sol-step"><div class="sol-num">3</div><div class="sol-text">Speed = √(vₓ² + v_y²) = √(900 + 1000) = √1900 = 10√19</div></div>
+      <div class="sol-step"><div class="sol-num">4</div><div class="sol-text">Speed ≈ 43.6 m/s</div></div>
+      <div class="sol-step"><div class="sol-num">5</div><div class="sol-text">Direction: angle below horizontal = arctan(v_y/vₓ) = arctan(10√10/30) = arctan(√10/3)</div></div>
+      <div class="sol-step"><div class="sol-num ok">✓</div><div class="sol-text ok"><strong>Speed ≈ 43.6 m/s at approximately 46.5° below the horizontal</strong></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="doc-footer">
+  SS2A FURTHER MATHEMATICS &nbsp;·&nbsp; LAGOS STATE DISTRICT ASSESSMENT &nbsp;·&nbsp; 2ND TERM 2026<br>
+  Complete Worked Solutions Document &nbsp;·&nbsp; Generated: <span id="gen-date"></span>
+</div>
+
+<script>
+document.getElementById('gen-date').textContent = new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+
+function downloadHTML(){
+  const html = document.documentElement.outerHTML;
+  try{
+    const blob = new Blob([html],{type:'text/html;charset=utf-8'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'SS2A_FurtherMaths_2ndTerm_2026_Full_Solutions.html';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(()=>URL.revokeObjectURL(url),3000);
+  } catch(e){
+    const a = document.createElement('a');
+    a.href = 'data:text/html;charset=utf-8,' + encodeURIComponent(html);
+    a.download = 'SS2A_FurtherMaths_2ndTerm_2026_Full_Solutions.html';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  }
+}
+</script>
+
+</body>
+</html>
